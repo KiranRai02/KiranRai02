@@ -10,16 +10,16 @@
 
 <br>
 
-<a href="https://github.com/Git0-Map1">
-<img src="https://komarev.com/ghpvc/?username=Git0-Map1&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views"/>
+<a href="https://github.com/KiranRai02">
+<img src="https://komarev.com/ghpvc/?username=KiranRai02&label=Profile%20Views&color=38BDF8&style=for-the-badge" alt="Profile Views"/>
 </a>
 
 <a href="mailto:git0map0@gmail.com">
 <img src="https://img.shields.io/badge/Email-git0map0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 
-<a href="https://github.com/Git0-Map1">
-<img src="https://img.shields.io/badge/GitHub-Git0--Map1-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+<a href="https://github.com/KiranRai02">
+<img src="https://img.shields.io/badge/GitHub-Kiran-Rai02-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
 </div>
