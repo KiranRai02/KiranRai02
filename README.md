@@ -178,7 +178,7 @@ Creating clean and intuitive interfaces with:
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Git0-Map1&bg_color=0F172A&color=38BDF8&line=0EA5E9&point=FFFFFF&area_color=0369A1&area=true&hide_border=true" width="95%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=KiranRai02&bg_color=0F172A&color=38BDF8&line=0EA5E9&point=FFFFFF&area_color=0369A1&area=true&hide_border=true" width="95%" />
 
 </div>
 
@@ -188,7 +188,7 @@ Creating clean and intuitive interfaces with:
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Git0-Map1/Git0-Map1/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+<img src="https://raw.githubusercontent.com/KiranRai02/KiranRai02/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 
 </div>
 
@@ -198,7 +198,7 @@ Creating clean and intuitive interfaces with:
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=Git0-Map1&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" />
+<img src="https://github-profile-trophy.vercel.app/?username=KiranRai02&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&row=1" width="95%" />
 
 </div>
 
@@ -209,11 +209,11 @@ Creating clean and intuitive interfaces with:
 <div align="center">
 
 <a href="https://github.com/Git0-Map1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Git0-Map1&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true&border_radius=12" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KiranRai02&repo=YOUR_PROJECT_1&theme=tokyonight&hide_border=true&border_radius=12" />
 </a>
 
 <a href="https://github.com/Git0-Map1">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Git0-Map1&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true&border_radius=12" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=KiranRai02&repo=YOUR_PROJECT_2&theme=tokyonight&hide_border=true&border_radius=12" />
 </a>
 
 </div>
@@ -271,7 +271,7 @@ Creating clean and intuitive interfaces with:
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
-<a href="https://github.com/Git0-Map1">
+<a href="https://github.com/KiranRai02">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
